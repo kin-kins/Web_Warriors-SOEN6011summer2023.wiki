@@ -4,7 +4,7 @@
 |:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|:-------------:|:-------------:|
 | | Review Project Description | Scrum Meeting 1 - Online | Working on assigned tasks | Working on assigned tasks | Scrum Meeting 2 - In-Person | Working on assigned tasks | Working on assigned tasks | Finishing touches and submission of Sprint 1 |
 
-# Epics and User Stories Backlog
+### Epics and User Stories Backlog
 
 <table>
     <tr>
