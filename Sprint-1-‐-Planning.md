@@ -1,3 +1,9 @@
+### Sprint 1 (July 5, 2023 – July 12, 2023) schedule:   
+
+| Sprint 1 / Dates | July 5, 2023 | July 6, 2023 | July 7, 2023 | July 8, 2023 | July 9, 2023 | July 10, 2023 | July 11, 2023 | July 12, 2023 |
+|:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|:-------------:|:-------------:|
+| | Review Project Description | Scrum Meeting 1 - Online | Working on assigned tasks | Working on assigned tasks | Scrum Meeting 2 - In-Person | Working on assigned tasks | Working on assigned tasks | Finishing touches and submission of Sprint 1 |
+
 # Epics and User Stories Backlog
 
 <table>
