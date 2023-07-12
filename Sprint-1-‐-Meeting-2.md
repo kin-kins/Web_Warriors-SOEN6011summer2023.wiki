@@ -1,7 +1,7 @@
 
 
 <h2>Sprint 1: Scrum Meeting 2 - Meeting minutes</h2>
-<p><strong>Location:</strong> Microsoft Teams Meeting</p>
+<p><strong>Location:</strong> In-person Meeting</p>
 <p><strong>Date:</strong> July 08, 2023</p>
 <p><strong>Time:</strong> 6:00 PM</p>
 <p><strong>Attendees:</strong> Shefali Upadhyaya, Iona Thomas, Ashu Kumar, Hani Saravanan, Jothi Basu Lkv, SanVinoth Pacham Sri Srinivasan</p>
