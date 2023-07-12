@@ -4,7 +4,7 @@
 
 # Team Members Roles and Responsibilities
 
-![Screenshot 2023-07-11 at 10 59 54 PM](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/assets/46474296/f136eba4-c128-48f7-98b3-c117d24ff14f)
-
-
+<p align="center">
+  <img src="https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/assets/46474296/f136eba4-c128-48f7-98b3-c117d24ff14f">
+</p>
 
