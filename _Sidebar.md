@@ -2,7 +2,7 @@
 
 **SPRINT 1**
 
-* [Planning](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-1-%E2%80%90-Meeting-1)
+* [Planning](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-1-%E2%80%90-Planning)
 
 * [Meeting 1](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-1-%E2%80%90-Meeting-1)
 
