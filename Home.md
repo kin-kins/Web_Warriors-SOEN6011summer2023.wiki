@@ -5,13 +5,14 @@
 # Problem Statement
 Career service applications are digital platforms that help people manage their careers by facilitating career-related tasks and providing resources and support. These programs can be accessed via computers, laptops, or mobile devices, making the services convenient and accessible. Some of the common features of career services applications include:
 
-Job Search and Application
-Resume/CV Creation and Management
-Career Assessment and Exploration
-Skill Development and Training
-Networking and Mentorship
-Interview Preparation and Mock Interviews
-Personalized recommendations and guidance
+1. Job Search and Application
+2. Resume/CV Creation and Management
+3. Career Assessment and Exploration
+4. Skill Development and Training
+5. Networking and Mentorship
+6. Interview Preparation and Mock Interviews
+7. Personalized recommendations and guidance
+
 Some of the well-known tools that help support individuals in their career development include LinkedIn, Handshake, Indeed, CareerBuilder, Glassdoor, Monster etc. Each tool has its own set of features and services to help people with various parts of their career planning, job search, and professional growth.
 
 The goal of this project is to create a career services platform where students and other job seekers may publish and update their resumes, perform job searches, and track the status of their applications. This service can also allow companies to narrow down their potential employee candidates and assist businesses locate specific people based on their needs, while job seekers can customize their profile to the market. The website can be accessed online with a PC or mobile devices having Internet access.
