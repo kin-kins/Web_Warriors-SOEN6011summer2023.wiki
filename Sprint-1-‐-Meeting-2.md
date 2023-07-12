@@ -43,9 +43,15 @@
       <td>In Progress (10%)</td>
     </tr>
     <tr>
+      <td>Making a plan of action for Sprint 2</td>
+      <td>All</td>
+      <td>July 12, 2023</td>
+      <td>Assigned</td>
+    </tr>
+    <tr>
       <td>Noting down the Meeting Minutes</td>
       <td>Iona</td>
-      <td>July 06, 2023</td>
+      <td>July 08, 2023</td>
       <td>Completed</td>
     </tr>
   </tbody>
