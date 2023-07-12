@@ -1,4 +1,4 @@
-* ### Project Approach
+### Project Approach
 The approach to the online career services system will differ depending on the type of the users:
 
 Students/Candidates can create an account on the portal. They can log into their account, build/upload their resume, browse through the job board, apply to positions, and track their applications.
