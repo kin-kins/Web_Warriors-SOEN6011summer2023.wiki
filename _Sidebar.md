@@ -4,4 +4,4 @@
 
 * [Meeting 1](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-1-%E2%80%90-Meeting-1)
 
-* [Meeting 2](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN)
+* [Meeting 2](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-1-%E2%80%90-Meeting-2)
