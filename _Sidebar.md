@@ -18,9 +18,9 @@
 
 * [Meeting 2](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-2-%E2%80%90-Meeting-2)
 
-* [Sprint 1 Retrospective]()
+* [Sprint 2 Retrospective]()
 
-* [Sprint 1 Review]()
+* [Sprint 2 Review]()
 
 **SPRINT 3**
 
