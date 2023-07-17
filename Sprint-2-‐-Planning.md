@@ -1,5 +1,6 @@
-The sprint cycle that will be followed in this sprint:
-### Sprint 2 (July 13, 2023 – July 19, 2023) schedule:   
+### Sprint 2 (July 13, 2023 – July 19, 2023) schedule: 
+
+The sprint cycle that will be followed in this sprint:  
 
 | Sprint 2 / Dates | July 13, 2023 | July 14, 2023 | July 15, 2023 | July 16, 2023 | July 17, 2023 | July 18, 2023 | July 19, 2023 |
 |:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|:-------------:|
