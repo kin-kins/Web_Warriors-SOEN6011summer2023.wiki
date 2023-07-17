@@ -1,4 +1,6 @@
-* [HOME](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki#team-members-roles-and-responsibilities)
+* [HOME](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki)
+
+* [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Risk-and-Risks-Management)
 
 **SPRINT 1**
 
