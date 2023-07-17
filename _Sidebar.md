@@ -1,4 +1,4 @@
-* [HOME](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki)
+* [Home](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki)
 
 * [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Risk-and-Risks-Management)
 
