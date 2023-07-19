@@ -5,7 +5,7 @@
 ***
 ### Summary
 
-Sprint Two focused on building upon the foundation established in Sprint One and partially completing two epics: Epic 1 and Epic 2. Following the agile methodology, the team aimed to implement the features, enhance collaboration using GitHub and leverage the project wiki for documentation.
+Sprint Two focused on building upon the foundation established in Sprint One, completion of Epic 1 and partial completion of Epic 2. Following the agile methodology, the team aimed to implement the features, enhance collaboration using GitHub and leverage the project wiki for documentation.
 
 ### Key Learnings and Insights:
 
