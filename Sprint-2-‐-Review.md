@@ -6,3 +6,12 @@ During Sprint 2, as planned, the main objective was setting the requirements for
 
 Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented in Sprint 2. During the review meeting, it was concluded that all the user stories of Table (a) and Table (f) were implemented in full. Therefore, the status of the tasks based on selected user stories to be implemented is as shown in the table below
 
+## Discussion of Action Items for next Sprint
+
+Based on the discussion conducted during the sprint review meeting, it was decided that the following items need to be tackled in the next sprint:
+* Evaluating the requirements and re-thinking the strategy used in Sprint 2
+* Modifying different aspects of the application that seem more appropriate
+* Fixing bugs consistently
+* Epics 3,4 will be considered for implementation in Sprint 2
+
+
