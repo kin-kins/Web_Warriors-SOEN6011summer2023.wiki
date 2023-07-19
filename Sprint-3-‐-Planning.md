@@ -69,7 +69,7 @@
          <td>Epic 2: Candidate Profile Management</td>
          <td>Iona Thomas</td>
          <td>20</td>
-         <td>US 3: Create/Modify Candidate Profile (Backlog from Sprint 2)</td>
+         <td>US 3: Create/Modify Candidate Profile <br><br> (Backlog from Sprint 2)</td>
          <td>As a candidate, I want to be able to create and modify my profile so that I can showcase my skills and experience to potential employers</td>
          <td>SanVinoth Pacham Sri Srinivasan </td>
        </tr>
@@ -79,7 +79,7 @@
          <td>Epic 6: Admin Management</td>
          <td>Iona Thomas</td>
          <td>34</td>
-         <td>US 13: Monitor and track job postings (Backlog from Sprint 2)</td>
+         <td>US 13: Monitor and track job postings <br><br> (Backlog from Sprint 2)</td>
          <td>As an admin, I want to be able to monitor and track all job postings and user activities on the platform, so that I can have visibility into the overall platform usage.</td>
         <td>SanVinoth Pacham</td>
       </tr>
