@@ -20,7 +20,7 @@
 
 * [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-2-%E2%80%90-Risks-and-Risks-Management)
 
-* [Sprint 2 Retrospective]()
+* [Sprint 2 Retrospective](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Retrospective-sprint-2)
 
 * [Sprint 2 Review]()
 
