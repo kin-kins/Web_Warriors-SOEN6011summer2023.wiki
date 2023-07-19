@@ -22,7 +22,7 @@
 
 * [Sprint 2 Retrospective](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-2-%E2%80%90-Retrospective)
 
-* [Sprint 2 Review]()
+* [Sprint 2 Review](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-2-%E2%80%90-Review)
 
 **SPRINT 3**
 
