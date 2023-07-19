@@ -550,3 +550,4 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
     </tr>
 </table>
 
+<img width="1101" alt="Screenshot 2023-07-17 at 5 23 12 PM" src="https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/assets/45181379/18a0acde-4d8a-48c7-a354-2179f271734f">
