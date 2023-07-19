@@ -15,4 +15,8 @@ Based on the discussion conducted during the sprint review meeting, it was decid
 * Epics 3,4 will be considered for implementation in Sprint 2
 * A detailed list of the goals for Sprint 3 along with a task-wise breakdown and assignment to the team members will be done in the Sprint 3 planning meeting
 
+## Time Taken
+
+The estimated time during the sprint 2 planning meeting versus the actual time taken to complete each task as recorded by the responsible member is shown in the table below.
+
 
