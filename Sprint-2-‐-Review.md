@@ -3,33 +3,6 @@
 During Sprint 2, as planned, the main objective was setting the requirements for the project using user stories and completing the implementation of epics 1,2,5 and 6. The user stories created are tabulated in Table 1 as shown below. They have been rated for priority and difficulty on a 3-point basis (Low/Moderate/High).
 ### (a) Epic 1: Package Management
 
-<html>
-<head>
-</head>
-<body>
-<table>
-  <thead>
-    <tr>
-      <th>S.No</th>
-      <th>User Stories</th>
-      <th>Priority</th>
-      <th>Difficulty</th> 
-    </tr>
-  </thead>
-  <tbody>
- <tr>
-      <td style="text-align: center;">1</td>
-      <td style="text-align: center;">As a Travel Agent, I want to be able to create a new travel package, so that I am able to offer it to my customers.</td>
-      <td style="text-align: center;">High</td>
-      <td style="text-align: center;">Moderate</td>
-    </tr>
-
-<tr>
-      <td style="text-align: center;">2</td>
-      <td style="text-align: center;">As a travel Agent, I want to be able to add flights to a travel package, so that I can provide a comprehensive itinerary to my customers.</td>
-      <td style="text-align: center;">High</td>
-      <td style="text-align: center;">Moderate</td>
-    </tr>
 
 ## Review of Task Completed
 
