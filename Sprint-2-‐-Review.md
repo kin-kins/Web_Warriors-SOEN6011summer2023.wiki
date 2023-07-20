@@ -205,7 +205,7 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td>5</td>
         <td>As a candidate, I want to be able to browse job offers so that I can find relevant job opportunities.</td>
         <td>Implement a job search feature that allows candidates to search for job offers based on criteria such as keywords, location, or industry.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
@@ -217,19 +217,19 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Implement pagination or infinite scrolling to handle a large number of job offers efficiently.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Include sorting options to enable candidates to sort job offers based on criteria such as relevance or application deadline.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Implement filters to allow candidates to refine their job search based on criteria such as job type, experience level, or salary range.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td>6</td>
