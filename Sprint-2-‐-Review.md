@@ -157,13 +157,13 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td>3</td>
         <td>As a candidate, I want to be able to create and modify my profile so that I can showcase my skills and experience to potential employers.</td>
         <td>Design and develop a candidate profile page with fields for personal information, education, skills, and experience.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Implement form validation to ensure the required fields are filled out and validate the input format.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
@@ -175,7 +175,7 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Implement an upload mechanism to allow candidates to add a profile picture.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td>4</td>
@@ -247,13 +247,13 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Enable candidates to include a personalized cover letter or additional documents with their application, if applicable.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Implement an application confirmation mechanism to provide candidates with a confirmation message or email.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
@@ -265,19 +265,19 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td>7</td>
         <td>As a candidate, I want to be able to track the status of my job applications, so that I can stay informed about the progress of my potential employment opportunities.</td>
         <td>Implement a job application management interface for candidates to view and track the status of their job applications.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Display relevant details about each application, including job title, company name, and application status.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Enable candidates to view updates or notifications related to their applications, such as interview invitations or application rejections.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td>8</td>
@@ -313,13 +313,13 @@ Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Develop analytics or reporting features to provide insights into job posting trends, user engagement, and platform usage.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Enable admins to view and filter job posting data based on criteria such as date range, job category, or employer.</td>
-        <td>Completed</td>
+        <td>Partially Completed</td>
     </tr>
 </table>
 
