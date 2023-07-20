@@ -175,7 +175,7 @@ Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Implement an upload mechanism to allow candidates to add a profile picture.</td>
-        <td>Partially Completed</td>
+        <td>Future scope (moved to Sprint 4) </td>
     </tr>
     <tr>
         <td>4</td>
@@ -217,7 +217,7 @@ Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Implement pagination or infinite scrolling to handle a large number of job offers efficiently.</td>
-        <td>Partially Completed</td>
+        <td>Future scope (moved to Sprint 4) </td>
     </tr>
     <tr>
         <td></td>
@@ -247,7 +247,7 @@ Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Enable candidates to include a personalized cover letter or additional documents with their application, if applicable.</td>
-        <td>Partially Completed</td>
+        <td>Future scope (moved to Sprint 4) </td>
     </tr>
     <tr>
         <td></td>
@@ -313,7 +313,7 @@ Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented 
         <td></td>
         <td></td>
         <td>Develop analytics or reporting features to provide insights into job posting trends, user engagement, and platform usage.</td>
-        <td>Partially Completed</td>
+        <td>Future scope (moved to Sprint 4) </td>
     </tr>
     <tr>
         <td></td>
