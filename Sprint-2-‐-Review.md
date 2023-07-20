@@ -102,7 +102,7 @@ During Sprint 2, as planned, the main objective was setting the requirements for
 
 ## Review of Task Completed
 
-Out of the six epics, it was decided that epics 1,2,3 and 6 will be implemented in Sprint 2. During the review meeting, it was concluded that all the user stories of Table (a) and Table (f) were implemented in full. Therefore, the status of the tasks based on selected user stories to be implemented is as shown in the table below
+Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented in Sprint 2. During the review meeting, it was concluded that all the user stories of Epic 1 is implemented fully and Epic 2,5,6 will be partially implemented. Therefore, the status of the tasks based on selected user stories to be implemented is as shown in the table below
 
 <table>
     <tr>
