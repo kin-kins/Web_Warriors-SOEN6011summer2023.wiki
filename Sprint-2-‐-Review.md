@@ -196,12 +196,6 @@ Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented 
         <td>Completed</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td>Implement a resume download feature for employers to access and review the candidate&#39;s qualifications.</td>
-        <td>Completed</td>
-    </tr>
-    <tr>
         <td>5</td>
         <td>As a candidate, I want to be able to browse job offers so that I can find relevant job opportunities.</td>
         <td>Implement a job search feature that allows candidates to search for job offers based on criteria such as keywords, location, or industry.</td>
@@ -265,19 +259,13 @@ Out of the six epics, it was decided that epics 1,2,5 and 6 will be implemented 
         <td>7</td>
         <td>As a candidate, I want to be able to track the status of my job applications, so that I can stay informed about the progress of my potential employment opportunities.</td>
         <td>Implement a job application management interface for candidates to view and track the status of their job applications.</td>
-        <td>Partially Completed</td>
+        <td>Completed</td>
     </tr>
     <tr>
         <td></td>
         <td></td>
         <td>Display relevant details about each application, including job title, company name, and application status.</td>
-        <td>Partially Completed</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td>Enable candidates to view updates or notifications related to their applications, such as interview invitations or application rejections.</td>
-        <td>Partially Completed</td>
+        <td>Completed</td>
     </tr>
     <tr>
         <td>8</td>
@@ -416,13 +404,6 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
         <td>4</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td>Implement an upload mechanism to allow candidates to add a profile picture.</td>
-        <td>3</td>
-        <td>4</td>
-    </tr>
-    <tr>
         <td>4</td>
         <td>As a candidate, I want to be able to upload and update my resume so that employers can quickly review my qualifications.</td>
         <td>Create a resume upload feature that allows candidates to select and upload their resume files.</td>
@@ -444,13 +425,6 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
         <td>3</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td>Implement a resume download feature for employers to access and review the candidate&#39;s qualifications.</td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
         <td>5</td>
         <td>As a candidate, I want to be able to browse job offers so that I can find relevant job opportunities.</td>
         <td>Implement a job search feature that allows candidates to search for job offers based on criteria such as keywords, location, or industry.</td>
@@ -463,13 +437,6 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
         <td>Design and develop a job listing page to display relevant job offers with key details such as job title, company name, and location.</td>
         <td>2</td>
         <td>1</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td>Implement pagination or infinite scrolling to handle a large number of job offers efficiently.</td>
-        <td>1</td>
-        <td>2</td>
     </tr>
     <tr>
         <td></td>
@@ -502,13 +469,6 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
     <tr>
         <td></td>
         <td></td>
-        <td>Enable candidates to include a personalized cover letter or additional documents with their application, if applicable.</td>
-        <td>2</td>
-        <td>2</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
         <td>Implement an application confirmation mechanism to provide candidates with a confirmation message or email.</td>
         <td>1</td>
         <td>1</td>
@@ -531,13 +491,6 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
         <td></td>
         <td></td>
         <td>Display relevant details about each application, including job title, company name, and application status.</td>
-        <td>1</td>
-        <td>1</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td>Enable candidates to view updates or notifications related to their applications, such as interview invitations or application rejections.</td>
         <td>1</td>
         <td>1</td>
     </tr>
@@ -575,13 +528,6 @@ The estimated time during the sprint 2 planning meeting versus the actual time t
         <td>Implement logging and tracking mechanisms to record job posting activities, such as job creation, modification, and deletion.</td>
         <td>1</td>
         <td>1</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td>Develop analytics or reporting features to provide insights into job posting trends, user engagement, and platform usage.</td>
-        <td>5</td>
-        <td>6</td>
     </tr>
     <tr>
         <td></td>
