@@ -170,7 +170,7 @@ The sprint cycle that will be followed in this sprint:
 		<td>Epic 5: Job Search and Application for candidates</td>
 		<td>Shefali Upadhyaya</td>
 		<td>30</td>
-		<td>US 9: Browse Job Offers and find relevant Job Opportunities</td>
+		<td>US 9: Browse Job Offers and find relevant Job Opportunities <br><br> (Backlog from Sprint 2) </td>
 		<td>As a candidate, I want to be able to browse job offers so that I can find relevant job opportunities.</td>
 		<td>Shefali Upadhyaya</td>
 	</tr>
@@ -180,7 +180,7 @@ The sprint cycle that will be followed in this sprint:
 		<td></td>
 		<td></td>
 		<td>32</td>
-		<td>US 11: Track Status of Job Application</td>
+		<td>US 11: Track Status of Job Application <br><br> (Backlog from Sprint 2) </td>
 		<td>As a candidate, I want to be able to track the status of my job applications, so that I can stay informed about the progress of my potential employment opportunities.</td>
                 <td>Hani Saravanan</td>
 	</tr>
