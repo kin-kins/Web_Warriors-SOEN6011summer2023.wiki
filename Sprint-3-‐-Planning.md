@@ -1,4 +1,85 @@
-### Sprint 3 schedule: TBD
+### Sprint 3 (July 21, 2023 – July 26, 2023) schedule 
+
+The sprint cycle that will be followed in this sprint:  
+
+| Sprint 3 / Dates | July 21, 2023 | July 22, 2023 | July 23, 2023 | July 24, 2023 | July 25, 2023 | July 26, 2023 |
+|:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|
+| | Review Sprint 3 Guidelines and Rubrics, Scrum Meeting 1 - Online | Working on assigned tasks | Scrum Meeting 2 - In-Person | Working on assigned tasks | Working on assigned tasks | Finishing touches and submission of Sprint 3 |
+
+### Tentative Hours to be spent by each Member
+
+<table>
+    <tr>
+        <td>ID</td>
+        <td>Member Names / Dates</td>
+        <td>21-Jul</td>
+        <td>22-Jul</td>
+        <td>23-Jul</td>
+        <td>24-Jul</td>
+        <td>25-Jul</td>
+        <td>26-Jul</td>
+    </tr>
+    <tr>
+        <td>M1</td>
+        <td>Ashu Kumar</td>
+        <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>3</td>
+        <td>5</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>M2</td>
+        <td>Jothi Basu Lkv</td>
+        <td>1</td>
+        <td>4</td>
+        <td>2</td>
+        <td>4</td>
+        <td>1</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>M3</td>
+        <td>SanVinoth Pacham</td>
+        <td>2</td>
+        <td>6</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>M4</td>
+        <td>Hani Saravanan</td>
+        <td>2</td>
+        <td>4</td>
+        <td>5</td>
+        <td>3</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>M5</td>
+        <td>Iona Thomas</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>M6</td>
+        <td>Shefali Upadhyaya</td>
+        <td>3</td>
+        <td>4</td>
+        <td>2</td>
+        <td>6</td>
+        <td>3</td>
+        <td>5</td>
+    </tr>
+</table>
 
 ### Epics and User Stories Backlog
 
@@ -64,7 +145,7 @@
 		<td>Hani Saravanan</td>
 	</tr>
         <tr>
-         <td>3</td>
+         <td>6</td>
          <td>17</td>
          <td>Epic 2: Candidate Profile Management</td>
          <td>Iona Thomas</td>
@@ -74,7 +155,7 @@
          <td>SanVinoth Pacham Sri Srinivasan </td>
        </tr>
        <tr>
-         <td>8</td>
+         <td>7</td>
          <td>25</td>
          <td>Epic 6: Admin Management</td>
          <td>Iona Thomas</td>
@@ -83,6 +164,26 @@
          <td>As an admin, I want to be able to monitor and track all job postings and user activities on the platform, so that I can have visibility into the overall platform usage.</td>
         <td>SanVinoth Pacham</td>
       </tr>
+      <tr>
+		<td>8</td>
+		<td>24</td>
+		<td>Epic 5: Job Search and Application for candidates</td>
+		<td>Shefali Upadhyaya</td>
+		<td>30</td>
+		<td>US 9: Browse Job Offers and find relevant Job Opportunities</td>
+		<td>As a candidate, I want to be able to browse job offers so that I can find relevant job opportunities.</td>
+		<td>Shefali Upadhyaya</td>
+	</tr>
+	<tr>
+		<td>9</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>32</td>
+		<td>US 11: Track Status of Job Application</td>
+		<td>As a candidate, I want to be able to track the status of my job applications, so that I can stay informed about the progress of my potential employment opportunities.</td>
+                <td>Hani Saravanan</td>
+	</tr>
 </table>
 
 ### Tasks Breakdown for Sprint 3: TBD
