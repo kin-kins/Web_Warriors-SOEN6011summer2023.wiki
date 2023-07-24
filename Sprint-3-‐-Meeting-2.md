@@ -25,19 +25,19 @@
   </thead>
   <tbody>
     <tr>
-      <td>Updating GitHub to reflect the stories and task estimates for Sprint 2</td>
+      <td>Updating GitHub to reflect the stories and task estimates for Sprint 3</td>
       <td>All</td>
       <td>July 22, 2023</td>
       <td>Completed</td>
     </tr>
     <tr>
-      <td>Add Acceptance Criteria to Sprint 2 user stories and tasks</td>
+      <td>Add Acceptance Criteria to Sprint 3 user stories and tasks</td>
       <td>Shefali, Iona</td>
       <td>July 24, 2023</td>
       <td>Completed</td>
     </tr>
     <tr>
-      <td>Development work of tasks in Sprint 2</td>
+      <td>Development work of tasks in Sprint 3</td>
       <td>All</td>
       <td>July 26, 2023</td>
       <td>In Progress (80%)</td>
