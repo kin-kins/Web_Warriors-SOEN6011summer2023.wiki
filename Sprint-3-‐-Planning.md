@@ -2,9 +2,9 @@
 
 The sprint cycle that will be followed in this sprint:  
 
-| Sprint 3 / Dates | July 21, 2023 | July 22, 2023 | July 23, 2023 | July 24, 2023 | July 25, 2023 | July 26, 2023 |
-|:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|
-| | Review Sprint 3 Guidelines and Rubrics, Scrum Meeting 1 - Online | Working on assigned tasks | Scrum Meeting 2 - In-Person | Working on assigned tasks | Working on assigned tasks | Finishing touches and submission of Sprint 3 |
+| Sprint 3 / Dates | July 21, 2023 | July 22, 2023 | July 23, 2023 | July 24, 2023 | July 25, 2023 | July 26, 2023 | July 27, 2023 | July 28, 2023 | July 29, 2023 | July 30, 2023 | July 31, 2023 |
+|:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|
+| | Review Sprint 3 Guidelines and Rubrics, Scrum Meeting 1 - Online | Working on assigned tasks | Scrum Meeting 2 - In-Person | Working on assigned tasks | Working on assigned tasks | Working on assigned tasks | Scrum Meeting 3 - Online | Working on assigned tasks | Working on assigned tasks | Scrum Meeting 4 - In-Person | Finishing touches and submission of Sprint 3 |
 
 ### Tentative Hours to be spent by each Member
 
@@ -18,11 +18,21 @@ The sprint cycle that will be followed in this sprint:
         <td>24-Jul</td>
         <td>25-Jul</td>
         <td>26-Jul</td>
+        <td>27-Jul</td>
+        <td>28-Jul</td>
+        <td>29-Jul</td>
+        <td>30-Jul</td>
+        <td>31-Jul</td>
     </tr>
     <tr>
         <td>M1</td>
         <td>Ashu Kumar</td>
         <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>3</td>
+        <td>5</td>
+        <td>4</td>
         <td>5</td>
         <td>2</td>
         <td>3</td>
@@ -38,11 +48,21 @@ The sprint cycle that will be followed in this sprint:
         <td>4</td>
         <td>1</td>
         <td>3</td>
+        <td>4</td>
+        <td>2</td>
+        <td>4</td>
+        <td>1</td>
+        <td>3</td>
     </tr>
     <tr>
         <td>M3</td>
         <td>SanVinoth Pacham</td>
         <td>2</td>
+        <td>6</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>4</td>
         <td>6</td>
         <td>1</td>
         <td>3</td>
@@ -58,6 +78,11 @@ The sprint cycle that will be followed in this sprint:
         <td>3</td>
         <td>1</td>
         <td>5</td>
+        <td>4</td>
+        <td>5</td>
+        <td>3</td>
+        <td>1</td>
+        <td>5</td>
     </tr>
     <tr>
         <td>M5</td>
@@ -68,11 +93,21 @@ The sprint cycle that will be followed in this sprint:
         <td>5</td>
         <td>3</td>
         <td>5</td>
+        <td>5</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
     </tr>
     <tr>
         <td>M6</td>
         <td>Shefali Upadhyaya</td>
         <td>3</td>
+        <td>4</td>
+        <td>5</td>
+        <td>6</td>
+        <td>3</td>
+        <td>5</td>
         <td>4</td>
         <td>2</td>
         <td>6</td>
