@@ -1,4 +1,4 @@
-### Sprint 3 (July 21, 2023 – July 26, 2023) schedule 
+### Sprint 3 (July 21, 2023 – July 31, 2023) schedule 
 
 The sprint cycle that will be followed in this sprint:  
 
