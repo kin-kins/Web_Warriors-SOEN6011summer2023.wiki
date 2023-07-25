@@ -36,9 +36,9 @@
 
 * [Testing Report]
 
-* [Sprint 2 Retrospective]
+* [Sprint 3 Retrospective]
 
-* [Sprint 2 Review]
+* [Sprint 3 Review]
 
 **SPRINT 4**
 
