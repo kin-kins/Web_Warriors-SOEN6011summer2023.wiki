@@ -40,24 +40,24 @@
       <td>Development work of tasks in Sprint 3</td>
       <td>All</td>
       <td>July 26, 2023</td>
-      <td>In Progress (80%)</td>
+      <td>In Progress (75%)</td>
     </tr>
     <tr>
       <td>Sprint Retrospective</td>
       <td>Hani</td>
-      <td>July 26, 2023</td>
+      <td>July 31, 2023</td>
       <td>In Progress</td>
     </tr>
     <tr>
       <td>Sprint Review</td>
       <td>Jothi</td>
-      <td>July 26, 2023</td>
+      <td>July 31, 2023</td>
       <td>In Progress</td>
     </tr>
     <tr>
       <td>Making a Plan of Action for Sprint 4</td>
       <td>All</td>
-      <td>July 26, 2023</td>
+      <td>July 31, 2023</td>
       <td>In Progress</td>
     </tr>
   </tbody>
