@@ -110,15 +110,15 @@ Out of the six epics, it was decided that all the epics will be implemented in t
 
 Based on the discussion conducted during the sprint review meeting, the following items need to be tackled in the next sprint:
 
-1. Evaluating the requirements and re-thinking the strategy used in Sprint 2
+1. Evaluating the requirements and re-thinking the strategy used in Sprint 3
 2. Modifying different aspects of the application that seem more appropriate
 3. Fixing bugs consistently
-4. Epics 3 and 4 will be considered for implementation in Sprint 2
-5. A detailed list of the goals for Sprint 3 along with a task-wise breakdown and assignment to the team members will be done in the Sprint 3 planning meeting.
+4. Partially completed tasks will be considered for implementation in Sprint 4
+5. A detailed list of the goals for Sprint 4 along with a task-wise breakdown and assignment to the team members will be done in the Sprint 4 planning meeting.
 
 ## Time Taken
 
-The estimated time during the Sprint 2 planning meeting versus the actual time taken to complete each task as recorded by the responsible member is shown in the table below.
+The estimated time during the Sprint 3 planning meeting versus the actual time taken to complete each task as recorded by the responsible member is shown in the table below.
 
 | Item Id | Story                                                                                                                                                                                                                   | Task                                                                                                                                       | Estimated Time to Complete(in hrs) | Actual Time taken to complete(in hrs) |
 |---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|---------------------------------------|
