@@ -38,7 +38,7 @@
 
 * [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Risks-&-Risks-Management)
 
-* [Testing Report] (https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Testing-Report)
+* [Testing Report](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Testing-Report)
 
 * [Sprint 3 Retrospective](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Retrospective)
 
