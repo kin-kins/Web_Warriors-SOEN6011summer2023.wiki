@@ -34,7 +34,7 @@
 
 * [Meeting 3](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Meeting-3)
 
-* [Meeting 3](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Meeting-4)
+* [Meeting 4](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Meeting-4)
 
 * [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Risks-&-Risks-Management)
 
