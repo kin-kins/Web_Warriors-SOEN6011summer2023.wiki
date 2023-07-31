@@ -40,7 +40,7 @@
 
 * [Testing Report]
 
-* [Sprint 3 Retrospective]
+* [Sprint 3 Retrospective](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Retrospective)
 
 * [Sprint 3 Review](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Review)
 
