@@ -40,3 +40,27 @@ Sprint Three focused on building upon the foundations established in Sprint One,
 
 ### Action Plan for Sprint 4
 
+**Monitoring and Logging Implementation:**
+
+* During Sprint four, the team will integrate robust monitoring and logging tools into the application. 
+* This will include setting up alerts and dashboards to track system performance and error logs effectively.
+
+**Refinement of Code Review Process:**
+
+* The team will focus on refining the code review process to maintain code quality and foster knowledge sharing. 
+* Conducting thorough code reviews, testing, providing constructive feedback, and addressing identified issues promptly will be prioritized.
+
+### Good Things That Went Well
+
+**Effective Collaboration:**
+
+* The team's efforts in fostering collaboration and communication were successful. 
+* This led to better knowledge sharing, quicker issue resolution, and a more cohesive work environment.
+
+**Efficient Utilization of Version Control and Containerization:**
+
+* The team's proficient use of Github CLI, Github Desktop, and Docker contributed to seamless code management, efficient collaboration, and streamlined deployments.
+
+
+By discussing these topics in the retrospective, the team can gain valuable insights, identify areas for improvement, and create an actionable plan to enhance their efficiency and collaboration in Sprint Four.
+
