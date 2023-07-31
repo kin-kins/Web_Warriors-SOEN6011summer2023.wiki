@@ -50,7 +50,7 @@ Sprint Three focused on building upon the foundations established in Sprint One,
 * The team will focus on refining the code review process to maintain code quality and foster knowledge sharing. 
 * Conducting thorough code reviews, testing, providing constructive feedback, and addressing identified issues promptly will be prioritized.
 
-### Good Things That Went Well
+### Things That Went Well
 
 **Effective Collaboration:**
 
