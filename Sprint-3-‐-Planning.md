@@ -220,5 +220,3 @@ The sprint cycle that will be followed in this sprint:
                 <td>Hani Saravanan</td>
 	</tr>
 </table>
-
-### Tasks Breakdown for Sprint 3: TBD
