@@ -5,7 +5,7 @@
 ***
 ### Summary
 
-Sprint Three focused on building upon the foundations established in Sprint One, Two, and the completion of Epic 3 and Epic 4 and partial completion of Epic 5. Following the agile methodology, the team aimed to implement new features, improve design models, enhance collaboration using GitHub, and leverage the project wiki for documentation.
+Sprint Three focused on building upon the foundations established in Sprint One, Two, and the completion of Epic 2, 3, 5, and 6 and partial completion of Epic 4. Following the agile methodology, the team aimed to implement new features, improve design models, enhance collaboration using GitHub, and leverage the project wiki for documentation.
 
 ### Key Learnings and Insights:
 
