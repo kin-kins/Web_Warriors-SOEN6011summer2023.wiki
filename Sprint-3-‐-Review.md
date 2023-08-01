@@ -177,4 +177,3 @@ The estimated time during the Sprint 3 planning meeting versus the actual time t
 
 ![image](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/assets/45181379/112ea63e-aff9-4da8-ba3a-45d110cecabe)
 
-Further, as reported and discussed, on average, the time taken for each of the following activities is as shown below.
