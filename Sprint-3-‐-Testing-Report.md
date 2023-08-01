@@ -4,7 +4,7 @@
 
 A well-structured testing plan is crucial to ensure the reliability, functionality, and security of the Career Services Platform. The plan should cover various types of testing, including unit testing, integration testing, and end-to-end testing, to validate the system at different levels. Here's a comprehensive testing plan for the Career Services Platform:
 
-### **Unit Testing:**
+### **1. Unit Testing:**
 
 _**Objective:**_ Verify the correctness of individual components and functions in isolation.
 
@@ -13,7 +13,7 @@ Test profile creation and modification functions for both candidates and employe
 Test job posting and application functionalities individually.
 Test validation and security features for user inputs and passwords.
 
-### **Integration Testing:**
+### **2. Integration Testing:**
 
 _**Objective:**_ Validate the interactions between different modules and ensure they work together as expected.
 
@@ -21,7 +21,7 @@ Test the integration between user registration and login functionalities.
 Test integration between profile management and job posting functionalities.
 Test integration of the user interface with the back-end functionalities.
 
-### **Acceptance Testing:**
+### **3. Acceptance Testing:**
 
 _**Objective:**_ Ensure that the application meets the specified requirements and user expectations.
 
@@ -30,28 +30,28 @@ Verify that registered users can log in and access their respective dashboards.
 Test the job posting and application process to ensure proper workflow.
 Test profile management features for candidates and employers.
 
-### **Usability and User Experience Testing:**
+### **4. Usability and User Experience Testing:**
 
 _**Objective:**_ Evaluate the overall user experience and ease of use.
 
 Conduct usability testing with real users to gather feedback on the user interface and navigation.
 Analyze user feedback to make necessary improvements to the design and flow.
 
-### **Error Handling and Recovery Testing:**
+### **5. Error Handling and Recovery Testing:**
 
 _**Objective:**_ Verify that the application gracefully handles errors and recovers from failures.
 
 Test for various error scenarios, such as invalid inputs or database failures.
 Ensure that appropriate error messages are displayed to users, helping them understand the issue.
 
-### **Continuous Integration and Deployment Testing:**
+### **6. Continuous Integration and Deployment Testing:**
 
 _**Objective:**_ Automate testing and validation as part of the continuous integration and deployment process.
 
 Set up automated test suites to run on every code commit.
 Ensure that tests are executed in a staging environment before deploying to production.
 
-### **User Acceptance Testing (UAT):**
+### **7. User Acceptance Testing (UAT):**
 
 _**Objective:**_ Validate the application from the user's perspective.
 
