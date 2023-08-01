@@ -66,10 +66,10 @@ Pytest is a popular testing framework in the Python ecosystem that allows develo
 
 ### **Testing Index Page:**
 
-**Test Case 1:** Verify if the index page is accessible.‎<br/>
-**Test Case 2:** Check if the index page contains essential elements like navigation links, headings, and call-to-action buttons.‎<br/>
-**Test Case 3:** Ensure that clicking on the login/register button redirects the user to the login page.‎<br/>
-**Test Case 4:** Test for any errors or exceptions raised while loading the index page.‎<br/>
+**1. Test Case 1:** Verify if the index page is accessible.‎<br/>
+**2. Test Case 2:** Check if the index page contains essential elements like navigation links, headings, and call-to-action buttons.‎<br/>
+**3. Test Case 3:** Ensure that clicking on the login/register button redirects the user to the login page.‎<br/>
+**4. Test Case 4:** Test for any errors or exceptions raised while loading the index page.‎<br/>
 
 **Results:**
 
@@ -79,9 +79,9 @@ Pytest is a popular testing framework in the Python ecosystem that allows develo
 
 ### **Testing Login Page:**
 
-**Test Case 1:** Verify if the login page is accessible.‎<br/>
-**Test Case 2:** Test the login functionality with valid credentials and ensure the user is redirected to the appropriate dashboard.‎<br/>
-**Test Case 3:** Test login with invalid credentials and verify appropriate error messages are displayed.‎<br/>
+**1. Test Case 1:** Verify if the login page is accessible.‎<br/>
+**2. Test Case 2:** Test the login functionality with valid credentials and ensure the user is redirected to the appropriate dashboard.‎<br/>
+**3. Test Case 3:** Test login with invalid credentials and verify appropriate error messages are displayed.‎<br/>
 
 **Results:**
 
@@ -91,9 +91,9 @@ _**ALL TEST CASES PASSED.**_
 
 ### **Testing Invalid URL:**
 
-**Test Case 1:** Verify the system's behavior when accessing a URL that does not exist.‎<br/>
-**Test Case 2:** Test for handling of incorrect or malformed URLs.‎<br/>
-**Test Case 3:** Ensure the system displays an appropriate error message for invalid URLs.‎<br/>
+**1. Test Case 1:** Verify the system's behavior when accessing a URL that does not exist.‎<br/>
+**2. Test Case 2:** Test for handling of incorrect or malformed URLs.‎<br/>
+**3. Test Case 3:** Ensure the system displays an appropriate error message for invalid URLs.‎<br/>
 
 **Results:**
 
