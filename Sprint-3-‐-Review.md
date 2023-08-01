@@ -4,12 +4,6 @@
 
 During Sprint 3, our main objective was to set the requirements for the project using user stories and complete the implementation of epics 1, 2, 3, 4, 5, and 6. The user stories for each epic were rated for priority and difficulty.
 
-### Epic 1: User Registration and Login
-
-| S.No | User Stories | Priority | Difficulty |
-|------|--------------|----------|------------|
-| 1    | As a user, I want to be able to create an account/register so that I can access the career services platform. | High | Moderate |
-| 2    | As a user, I want to be able to log in using my email and password so that I can securely access my account. | High | Moderate |
 
 ### Epic 2: Candidate Profile Management
 
@@ -24,13 +18,6 @@ During Sprint 3, our main objective was to set the requirements for the project 
 |------|--------------|----------|------------|
 | 1    | As an employer, I want to be able to create and manage job posts so that I can attract potential candidates. | High | Moderate |
 | 2    | As an employer, I want to be able to track the status of my job posts so that I can effectively manage the hiring process. | High | High |
-
-### Epic 4: Candidate Browsing and Application for Employers
-
-| S.No | User Stories | Priority | Difficulty |
-|------|--------------|----------|------------|
-| 1    | As an employer, I want to be able to browse candidate profiles so that I can find suitable candidates for my job openings. | Moderate | High |
-| 2    | As an employer, I want to be able to select and schedule interviews with candidates who have applied to my job offers, so that I can identify the most suitable candidates for the positions. | Moderate | High |
 
 ### Epic 5: Job Search and Application for Candidates
 
