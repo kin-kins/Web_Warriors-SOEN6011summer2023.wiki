@@ -38,7 +38,7 @@
 
 * [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Risks-&-Risks-Management)
 
-* [Continuous Integration (CI) Plan of Action] (https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Continuous-Integration-(CI)--%E2%80%90-Plan-Of-Action)
+* [Continuous Integration (CI) Plan of Action](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Continuous-Integration-(CI)--%E2%80%90-Plan-Of-Action)
 
 * [Testing Report](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-3-%E2%80%90-Testing-Report)
 
