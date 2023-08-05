@@ -7,7 +7,7 @@
 <h3>Agenda items</h3>
 <ul>
   <li>Sprint 4 Guidelines and Rubrics Discussion</li>
-  <li>Sprint 3 Retrospective Discussion</li>
+  <li>Sprint 4 Retrospective Discussion</li>
   <li>Additional Development Tasks Discussion</li>
   <li>Pending Development Tasks Discussion</li>
   <li>UAT Testing Plan Discussion</li>
