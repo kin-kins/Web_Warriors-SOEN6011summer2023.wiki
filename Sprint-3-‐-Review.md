@@ -2,7 +2,7 @@
 
 ## Sprint 3 Goals
 
-During Sprint 3, our main objective was to set the requirements for the project using user stories and complete the implementation of epics 1, 2, 3, 4, 5, and 6. The user stories for each epic were rated for priority and difficulty.
+During Sprint 3, our main objective was to set the requirements for the project using user stories and complete the implementation of epics 2, 3, 5, and 6. The user stories for each epic were rated for priority and difficulty.
 
 
 ### Epic 2: Candidate Profile Management
