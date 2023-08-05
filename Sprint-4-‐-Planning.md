@@ -1,6 +1,106 @@
-### Sprint 4 (August 1, 2023 – August 9, 2023) schedule: TBA
+### Sprint 4 (August 1, 2023 – August 9, 2023) schedule
 
-### Tentative Hours to be spent by each Member: TBA
+The sprint cycle that will be followed in this sprint:  
+
+| Sprint 4 / Dates | August 1, 2023 | August 2, 2023 | August 3, 2023 | August 4, 2023 | August 5, 2023 | August 6, 2023 | August 7, 2023 | August 8, 2023 | August 9, 2023 |
+|:----------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:-------------:|:------------:|:------------:|:------------:|
+| | Review Sprint 4 Guidelines and Rubrics | Scrum Meeting 1 - Online | Working on assigned tasks | Working on assigned tasks | Working on assigned tasks | Scrum Meeting 2 - In-Person | Working on assigned tasks | Working on assigned tasks | Finishing touches and submission of Sprint 4 & Presentation |
+
+### Tentative Hours to be spent by each Member
+
+<table>
+    <tr>
+        <td>ID</td>
+        <td>Member Names / Dates</td>
+        <td>1-Aug</td>
+        <td>2-Aug</td>
+        <td>3-Aug</td>
+        <td>4-Aug</td>
+        <td>5-Aug</td>
+        <td>6-Aug</td>
+        <td>7-Aug</td>
+        <td>8-Aug</td>
+        <td>9-Aug</td>
+    </tr>
+    <tr>
+        <td>M1</td>
+        <td>Ashu Kumar</td>
+        <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>6</td>
+        <td>5</td>
+        <td>4</td>
+        <td>5</td>
+        <td>6</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>M2</td>
+        <td>Jothi Basu Lkv</td>
+        <td>1</td>
+        <td>4</td>
+        <td>2</td>
+        <td>4</td>
+        <td>1</td>
+        <td>3</td>
+        <td>4</td>
+        <td>2</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>M3</td>
+        <td>SanVinoth Pacham</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>4</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>M4</td>
+        <td>Hani Saravanan</td>
+        <td>2</td>
+        <td>4</td>
+        <td>5</td>
+        <td>3</td>
+        <td>1</td>
+        <td>5</td>
+        <td>4</td>
+        <td>5</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>M5</td>
+        <td>Iona Thomas</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+        <td>5</td>
+        <td>2</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>M6</td>
+        <td>Shefali Upadhyaya</td>
+        <td>3</td>
+        <td>4</td>
+        <td>5</td>
+        <td>6</td>
+        <td>3</td>
+        <td>5</td>
+        <td>4</td>
+        <td>2</td>
+        <td>4</td>
+    </tr>
+</table>
 
 ### Epics Backlog
 
