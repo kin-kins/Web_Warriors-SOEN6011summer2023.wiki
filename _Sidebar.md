@@ -49,3 +49,17 @@
 **SPRINT 4**
 
 * [Planning](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-4-%E2%80%90-Planning)
+
+* [Meeting 1](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-4-%E2%80%90-Meeting-1)
+
+* [Meeting 2]
+
+* [Risks & Risks Management]
+
+* [UAT]
+
+* [Testing Report]
+
+* [Sprint 4 Retrospective]
+
+* [Sprint 4 Review]
