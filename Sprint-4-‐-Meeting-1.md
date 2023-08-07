@@ -45,13 +45,13 @@
     <tr>
       <td>Sprint Retrospective</td>
       <td>Hani</td>
-      <td>August 1, 2023</td>
+      <td>August 9, 2023</td>
       <td>Assigned</td>
     </tr>
     <tr>
       <td>Sprint Review</td>
       <td>Jothi</td>
-      <td>August 1, 2023</td>
+      <td>August 9, 2023</td>
       <td>Assigned</td>
     </tr>
   </tbody>
