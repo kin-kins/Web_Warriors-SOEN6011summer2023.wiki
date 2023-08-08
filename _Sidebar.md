@@ -64,4 +64,4 @@
 
 * [Sprint 4 Review]
 
-* [Future Scope]
+* [Future Scope](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Future-Scope)
