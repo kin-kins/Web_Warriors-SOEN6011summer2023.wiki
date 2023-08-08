@@ -54,7 +54,7 @@
 
 * [Meeting 2](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-4-%E2%80%90-Meeting-2)
 
-* [Risks & Risks Management]
+* [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-4-%E2%80%90-Risks-&-Risks-Management)
 
 * [UAT]
 
