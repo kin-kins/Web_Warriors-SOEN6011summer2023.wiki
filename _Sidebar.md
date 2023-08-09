@@ -56,7 +56,7 @@
 
 * [Risks & Risks Management](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-4-%E2%80%90-Risks-&-Risks-Management)
 
-* [UAT] (https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/UAT)
+* [UAT](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/UAT)
 
 * [Testing Report]
 
