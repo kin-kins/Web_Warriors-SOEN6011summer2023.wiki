@@ -64,3 +64,55 @@ The resume is successfully saved or uploaded.
 ### **Expected Result:**
 The applied job offer is marked as applied.
 
+## 3. Tracking Testing:
+
+### **Description:**
+Test the tracking functionality for both employers and candidates.
+
+### **Preconditions:** 
+Relevant posts and applications are available for tracking.
+
+### **a. Test Steps:**
+
+1. Log in as an employer.
+1. Navigate to the "Job Posting" section.
+1. Verify that the list of posted job offers is displayed.
+
+### **Expected Result:** 
+The list of posted job offers is displayed correctly.
+
+### **b. Test Steps:**
+
+1. Log in as a candidate.
+1. Navigate to the "Applied" section.
+1. Verify that the list of applied job offers is displayed.
+
+### **Expected Result:** 
+The list of applied job offers is displayed accurately.
+
+## 4. Admin User Testing:
+
+### **Description:** 
+Test the admin user's ability to manage user profiles, job postings, and tracking.
+
+### **Preconditions:** 
+Logged in as an admin user.
+
+### **a. Test Steps:**
+
+1. View and manage user profiles.
+1. Verify the ability to edit or delete user profiles.
+
+### **Expected Result:** 
+Admin can view and manage user profiles effectively.
+
+### **b. Test Steps:**
+
+1. Navigate to the "View Jobs" section.
+1. View and manage job postings and tracking information.
+1. Verify the ability to review or remove job postings.
+
+### **Expected Result:** 
+Admin can access and manage job postings and tracking information successfully.
+
+
