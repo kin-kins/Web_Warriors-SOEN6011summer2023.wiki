@@ -62,6 +62,6 @@
 
 * [Sprint 4 Retrospective]
 
-* [Sprint 4 Review]
+* [Sprint 4 Review](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Sprint-4-%E2%80%90-Review)
 
 * [Future Scope](https://github.com/kin-kins/Web_Warriors-SOEN6011summer2023/wiki/Future-Scope)
