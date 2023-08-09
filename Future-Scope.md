@@ -1,4 +1,4 @@
-In this project, Epics 1 - 7 were focused on, in which there were 14 user stories that were broken down into multiple tasks. An opportunity to realize some potential features that could be worked as an enhancement or as an additional feature was given. Some potential features that could potentially be worked on are mentioned in the table below.
+In this project, Epics 1 - 7 were focused on, in which there were 14 user stories that were broken down into multiple tasks. An opportunity to realize some potential features that could be worked as an enhancement or as an additional feature was given. Some features that could potentially be worked on are mentioned in the table below.
 
 ## Epic & Tasks Backlog
 
